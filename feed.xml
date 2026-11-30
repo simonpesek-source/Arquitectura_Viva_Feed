@@ -4,8 +4,16 @@
   <title>Arquitectura Viva - Works</title>
   <link>https://arquitecturaviva.com/works</link>
   <description>Nejnovější projekty z Arquitectura Viva</description>
-  <lastBuildDate>Sun, 29 Nov 2026 16:33:38 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 20:33:43 GMT</lastBuildDate>
   
+        <item>
+            <title><![CDATA[Gerhard Richter  Annabelle SelldorfQatar]]></title>
+            <link>https://arquitecturaviva.com/works/pabellon-de-doha</link>
+            <guid>https://arquitecturaviva.com/works/pabellon-de-doha</guid>
+            <description><![CDATA[<p><strong>Gerhard Richter  Annabelle SelldorfQatar</strong></p>]]></description>
+            <enclosure url="https://arquitecturaviva.com/assets/uploads/obras/59833/av_imagen_listados.jpeg?h=b8cce601" type="image/jpeg" length="1024" />
+            <media:content url="https://arquitecturaviva.com/assets/uploads/obras/59833/av_imagen_listados.jpeg?h=b8cce601" medium="image" />
+        </item>
         <item>
             <title><![CDATA[matos gameiro arquitectos  atelier BugioPortugal]]></title>
             <link>https://arquitecturaviva.com/works/instituto-de-educacion-secundaria-en-cascais</link>
@@ -43,8 +51,8 @@
             <link>https://arquitecturaviva.com/works/centro-de-salud-son-ferriol-en-palma-de-mallorca</link>
             <guid>https://arquitecturaviva.com/works/centro-de-salud-son-ferriol-en-palma-de-mallorca</guid>
             <description><![CDATA[<p><strong>Laboqueria Arquitectura  munarqSpain</strong></p>]]></description>
-            <enclosure url="https://arquitecturaviva.com/assets/uploads/obras/59799/av_thumb__av_imagen.webp?h=fd22e0cf" type="image/jpeg" length="1024" />
-            <media:content url="https://arquitecturaviva.com/assets/uploads/obras/59799/av_thumb__av_imagen.webp?h=fd22e0cf" medium="image" />
+            <enclosure url="https://arquitecturaviva.com/assets/uploads/obras/59799/av_thumb__av_imagen.webp?h=11aa2dea" type="image/jpeg" length="1024" />
+            <media:content url="https://arquitecturaviva.com/assets/uploads/obras/59799/av_thumb__av_imagen.webp?h=11aa2dea" medium="image" />
         </item>
         <item>
             <title><![CDATA[Amann-Cánovas-MaruriSpain]]></title>
@@ -157,14 +165,6 @@
             <description><![CDATA[<p><strong>MWArchitektenAustria</strong></p>]]></description>
             <enclosure url="https://arquitecturaviva.com/assets/uploads/obras/59743/av_thumb__av_imagen.webp?h=9b95aa8f" type="image/jpeg" length="1024" />
             <media:content url="https://arquitecturaviva.com/assets/uploads/obras/59743/av_thumb__av_imagen.webp?h=9b95aa8f" medium="image" />
-        </item>
-        <item>
-            <title><![CDATA[Alison Brooks ArchitectsUnited Kingdom]]></title>
-            <link>https://arquitecturaviva.com/works/torre-residencial-cadence-en-londres</link>
-            <guid>https://arquitecturaviva.com/works/torre-residencial-cadence-en-londres</guid>
-            <description><![CDATA[<p><strong>Alison Brooks ArchitectsUnited Kingdom</strong></p>]]></description>
-            <enclosure url="https://arquitecturaviva.com/assets/uploads/obras/59733/av_thumb__av_imagen.webp?h=dbcc1fdf" type="image/jpeg" length="1024" />
-            <media:content url="https://arquitecturaviva.com/assets/uploads/obras/59733/av_thumb__av_imagen.webp?h=dbcc1fdf" medium="image" />
         </item>
 </channel>
 </rss>
