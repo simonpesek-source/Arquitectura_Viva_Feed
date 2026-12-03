@@ -4,8 +4,24 @@
   <title>Arquitectura Viva - Works</title>
   <link>https://arquitecturaviva.com/works</link>
   <description>Nejnovější projekty z Arquitectura Viva</description>
-  <lastBuildDate>Wed, 02 Dec 2026 05:04:45 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 09:30:40 GMT</lastBuildDate>
   
+        <item>
+            <title><![CDATA[ZHA - Zaha Hadid ArchitectsMorocco]]></title>
+            <link>https://arquitecturaviva.com/works/teatro-real-de-rabat</link>
+            <guid>https://arquitecturaviva.com/works/teatro-real-de-rabat</guid>
+            <description><![CDATA[<p><strong>ZHA - Zaha Hadid ArchitectsMorocco</strong></p>]]></description>
+            <enclosure url="https://arquitecturaviva.com/assets/uploads/obras/59847/av_thumb__av_imagen.webp?h=d353c7ed" type="image/jpeg" length="1024" />
+            <media:content url="https://arquitecturaviva.com/assets/uploads/obras/59847/av_thumb__av_imagen.webp?h=d353c7ed" medium="image" />
+        </item>
+        <item>
+            <title><![CDATA[Adjaye AssociatesBarbados]]></title>
+            <link>https://arquitecturaviva.com/works/monumento-en-memoria-de-los-esclavos-en-newton-plantation</link>
+            <guid>https://arquitecturaviva.com/works/monumento-en-memoria-de-los-esclavos-en-newton-plantation</guid>
+            <description><![CDATA[<p><strong>Adjaye AssociatesBarbados</strong></p>]]></description>
+            <enclosure url="https://arquitecturaviva.com/assets/uploads/obras/59845/av_thumb__av_imagen.webp?h=b90fd24b" type="image/jpeg" length="1024" />
+            <media:content url="https://arquitecturaviva.com/assets/uploads/obras/59845/av_thumb__av_imagen.webp?h=b90fd24b" medium="image" />
+        </item>
         <item>
             <title><![CDATA[Stanton Williams  Asif Khan  Julian Harrap ArchitectsUnited Kingdom]]></title>
             <link>https://arquitecturaviva.com/works/museo-de-londres</link>
@@ -149,22 +165,6 @@
             <description><![CDATA[<p><strong>Herzog & de Meuron  EHDD  James Corner Field OperationsUnited States</strong></p>]]></description>
             <enclosure url="https://arquitecturaviva.com/assets/uploads/obras/59751/av_thumb__av_imagen.webp?h=eede2a7f" type="image/jpeg" length="1024" />
             <media:content url="https://arquitecturaviva.com/assets/uploads/obras/59751/av_thumb__av_imagen.webp?h=eede2a7f" medium="image" />
-        </item>
-        <item>
-            <title><![CDATA[Héctor Fernández ElorzaSpain]]></title>
-            <link>https://arquitecturaviva.com/works/remodelacion-de-la-plaza-de-espana-en-almudevar</link>
-            <guid>https://arquitecturaviva.com/works/remodelacion-de-la-plaza-de-espana-en-almudevar</guid>
-            <description><![CDATA[<p><strong>Héctor Fernández ElorzaSpain</strong></p>]]></description>
-            <enclosure url="https://arquitecturaviva.com/assets/uploads/obras/59747/av_thumb__av_imagen.webp?h=cfff14f5" type="image/jpeg" length="1024" />
-            <media:content url="https://arquitecturaviva.com/assets/uploads/obras/59747/av_thumb__av_imagen.webp?h=cfff14f5" medium="image" />
-        </item>
-        <item>
-            <title><![CDATA[Foster + Partners  ManicaItaly]]></title>
-            <link>https://arquitecturaviva.com/works/nuevo-estadio-de-san-siro-en-milan</link>
-            <guid>https://arquitecturaviva.com/works/nuevo-estadio-de-san-siro-en-milan</guid>
-            <description><![CDATA[<p><strong>Foster + Partners  ManicaItaly</strong></p>]]></description>
-            <enclosure url="https://arquitecturaviva.com/assets/uploads/obras/59745/av_thumb__av_imagen.webp?h=94639083" type="image/jpeg" length="1024" />
-            <media:content url="https://arquitecturaviva.com/assets/uploads/obras/59745/av_thumb__av_imagen.webp?h=94639083" medium="image" />
         </item>
 </channel>
 </rss>
