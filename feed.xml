@@ -4,8 +4,16 @@
   <title>Arquitectura Viva - Works</title>
   <link>https://arquitecturaviva.com/works</link>
   <description>Nejnovější projekty z Arquitectura Viva</description>
-  <lastBuildDate>Tue, 08 Dec 2026 19:50:29 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 22:49:01 GMT</lastBuildDate>
   
+        <item>
+            <title><![CDATA[AO Architects OfficeBrazil]]></title>
+            <link>https://arquitecturaviva.com/works/pabellon-iz-en-so-paulo</link>
+            <guid>https://arquitecturaviva.com/works/pabellon-iz-en-so-paulo</guid>
+            <description><![CDATA[<p><strong>AO Architects OfficeBrazil</strong></p>]]></description>
+            <enclosure url="https://arquitecturaviva.com/assets/uploads/obras/59853/av_thumb__av_imagen.jpeg?h=95adb8fe" type="image/jpeg" length="1024" />
+            <media:content url="https://arquitecturaviva.com/assets/uploads/obras/59853/av_thumb__av_imagen.jpeg?h=95adb8fe" medium="image" />
+        </item>
         <item>
             <title><![CDATA[Herzog & de MeuronUnited States]]></title>
             <link>https://arquitecturaviva.com/works/museo-de-arte-de-memphis</link>
@@ -157,14 +165,6 @@
             <description><![CDATA[<p><strong>John McAslanUnited Kingdom</strong></p>]]></description>
             <enclosure url="https://arquitecturaviva.com/assets/uploads/obras/59727/av_thumb__av_imagen.webp?h=bd7d7f51" type="image/jpeg" length="1024" />
             <media:content url="https://arquitecturaviva.com/assets/uploads/obras/59727/av_thumb__av_imagen.webp?h=bd7d7f51" medium="image" />
-        </item>
-        <item>
-            <title><![CDATA[Lily Zhang  Wataru ShinjiChina]]></title>
-            <link>https://arquitecturaviva.com/works/earth-garden-en-shenzhen</link>
-            <guid>https://arquitecturaviva.com/works/earth-garden-en-shenzhen</guid>
-            <description><![CDATA[<p><strong>Lily Zhang  Wataru ShinjiChina</strong></p>]]></description>
-            <enclosure url="https://arquitecturaviva.com/assets/uploads/obras/59785/av_thumb__av_imagen.webp?h=9426d1af" type="image/jpeg" length="1024" />
-            <media:content url="https://arquitecturaviva.com/assets/uploads/obras/59785/av_thumb__av_imagen.webp?h=9426d1af" medium="image" />
         </item>
 </channel>
 </rss>
