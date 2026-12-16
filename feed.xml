@@ -4,8 +4,16 @@
   <title>Arquitectura Viva - Works</title>
   <link>https://arquitecturaviva.com/works</link>
   <description>Nejnovější projekty z Arquitectura Viva</description>
-  <lastBuildDate>Wed, 16 Dec 2026 03:16:37 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 18:28:23 GMT</lastBuildDate>
   
+        <item>
+            <title><![CDATA[John McAslanUnited Kingdom]]></title>
+            <link>https://arquitecturaviva.com/works/centro-de-investigacion-arqueologica-del-museo-britanico-en-shinfield</link>
+            <guid>https://arquitecturaviva.com/works/centro-de-investigacion-arqueologica-del-museo-britanico-en-shinfield</guid>
+            <description><![CDATA[<p><strong>John McAslanUnited Kingdom</strong></p>]]></description>
+            <enclosure url="https://arquitecturaviva.com/assets/uploads/obras/59883/av_thumb__av_imagen.jpeg?h=951affa3" type="image/jpeg" length="1024" />
+            <media:content url="https://arquitecturaviva.com/assets/uploads/obras/59883/av_thumb__av_imagen.jpeg?h=951affa3" medium="image" />
+        </item>
         <item>
             <title><![CDATA[Lucas Borges FernandesBrazil]]></title>
             <link>https://arquitecturaviva.com/works/casa-patio-en-patos-de-minas</link>
@@ -157,14 +165,6 @@
             <description><![CDATA[<p><strong>OFS architectsSpain</strong></p>]]></description>
             <enclosure url="https://arquitecturaviva.com/assets/uploads/obras/59795/av_thumb__av_imagen.webp?h=1b888ad7" type="image/jpeg" length="1024" />
             <media:content url="https://arquitecturaviva.com/assets/uploads/obras/59795/av_thumb__av_imagen.webp?h=1b888ad7" medium="image" />
-        </item>
-        <item>
-            <title><![CDATA[Cristóbal Noguera   Abarca y Palma ArquitectosChile]]></title>
-            <link>https://arquitecturaviva.com/works/casa-en-puerto-clocker</link>
-            <guid>https://arquitecturaviva.com/works/casa-en-puerto-clocker</guid>
-            <description><![CDATA[<p><strong>Cristóbal Noguera   Abarca y Palma ArquitectosChile</strong></p>]]></description>
-            <enclosure url="https://arquitecturaviva.com/assets/uploads/obras/59789/av_thumb__av_imagen.webp?h=aa7d36f2" type="image/jpeg" length="1024" />
-            <media:content url="https://arquitecturaviva.com/assets/uploads/obras/59789/av_thumb__av_imagen.webp?h=aa7d36f2" medium="image" />
         </item>
 </channel>
 </rss>
