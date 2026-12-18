@@ -4,23 +4,31 @@
   <title>Arquitectura Viva - Works</title>
   <link>https://arquitecturaviva.com/works</link>
   <description>Nejnovější projekty z Arquitectura Viva</description>
-  <lastBuildDate>Thu, 17 Dec 2026 14:41:32 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 14:28:26 GMT</lastBuildDate>
   
+        <item>
+            <title><![CDATA[OLAestudioSpain]]></title>
+            <link>https://arquitecturaviva.com/works/mercado-de-ponteareas</link>
+            <guid>https://arquitecturaviva.com/works/mercado-de-ponteareas</guid>
+            <description><![CDATA[<p><strong>OLAestudioSpain</strong></p>]]></description>
+            <enclosure url="https://arquitecturaviva.com/assets/uploads/obras/59885/av_thumb__av_imagen.webp?h=22614f37" type="image/jpeg" length="1024" />
+            <media:content url="https://arquitecturaviva.com/assets/uploads/obras/59885/av_thumb__av_imagen.webp?h=22614f37" medium="image" />
+        </item>
         <item>
             <title><![CDATA[AMAAItaly]]></title>
             <link>https://arquitecturaviva.com/works/1-1-study-model-house-en-arzignano</link>
             <guid>https://arquitecturaviva.com/works/1-1-study-model-house-en-arzignano</guid>
             <description><![CDATA[<p><strong>AMAAItaly</strong></p>]]></description>
-            <enclosure url="https://arquitecturaviva.com/assets/uploads/obras/59893/av_thumb__av_imagen.jpeg?h=b36ecb63" type="image/jpeg" length="1024" />
-            <media:content url="https://arquitecturaviva.com/assets/uploads/obras/59893/av_thumb__av_imagen.jpeg?h=b36ecb63" medium="image" />
+            <enclosure url="https://arquitecturaviva.com/assets/uploads/obras/59893/av_thumb__av_imagen.webp?h=b36ecb63" type="image/jpeg" length="1024" />
+            <media:content url="https://arquitecturaviva.com/assets/uploads/obras/59893/av_thumb__av_imagen.webp?h=b36ecb63" medium="image" />
         </item>
         <item>
             <title><![CDATA[Edge ArchitectsChina]]></title>
             <link>https://arquitecturaviva.com/works/secadero-de-cafe-en-baoshan</link>
             <guid>https://arquitecturaviva.com/works/secadero-de-cafe-en-baoshan</guid>
             <description><![CDATA[<p><strong>Edge ArchitectsChina</strong></p>]]></description>
-            <enclosure url="https://arquitecturaviva.com/assets/uploads/obras/59889/av_thumb__av_imagen.jpeg?h=f0a73b39" type="image/jpeg" length="1024" />
-            <media:content url="https://arquitecturaviva.com/assets/uploads/obras/59889/av_thumb__av_imagen.jpeg?h=f0a73b39" medium="image" />
+            <enclosure url="https://arquitecturaviva.com/assets/uploads/obras/59889/av_thumb__av_imagen.webp?h=f0a73b39" type="image/jpeg" length="1024" />
+            <media:content url="https://arquitecturaviva.com/assets/uploads/obras/59889/av_thumb__av_imagen.webp?h=f0a73b39" medium="image" />
         </item>
         <item>
             <title><![CDATA[John McAslanUnited Kingdom]]></title>
@@ -157,14 +165,6 @@
             <description><![CDATA[<p><strong>Mold ArchitectsGreece</strong></p>]]></description>
             <enclosure url="https://arquitecturaviva.com/assets/uploads/obras/59803/av_thumb__av_imagen.webp?h=fe7092c1" type="image/jpeg" length="1024" />
             <media:content url="https://arquitecturaviva.com/assets/uploads/obras/59803/av_thumb__av_imagen.webp?h=fe7092c1" medium="image" />
-        </item>
-        <item>
-            <title><![CDATA[Laboqueria Arquitectura  munarqSpain]]></title>
-            <link>https://arquitecturaviva.com/works/centro-de-salud-son-ferriol-en-palma-de-mallorca</link>
-            <guid>https://arquitecturaviva.com/works/centro-de-salud-son-ferriol-en-palma-de-mallorca</guid>
-            <description><![CDATA[<p><strong>Laboqueria Arquitectura  munarqSpain</strong></p>]]></description>
-            <enclosure url="https://arquitecturaviva.com/assets/uploads/obras/59799/av_thumb__av_imagen.webp?h=11aa2dea" type="image/jpeg" length="1024" />
-            <media:content url="https://arquitecturaviva.com/assets/uploads/obras/59799/av_thumb__av_imagen.webp?h=11aa2dea" medium="image" />
         </item>
 </channel>
 </rss>
