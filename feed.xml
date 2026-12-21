@@ -4,8 +4,24 @@
   <title>Arquitectura Viva - Works</title>
   <link>https://arquitecturaviva.com/works</link>
   <description>Nejnovější projekty z Arquitectura Viva</description>
-  <lastBuildDate>Sun, 20 Dec 2026 13:51:48 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 17:19:26 GMT</lastBuildDate>
   
+        <item>
+            <title><![CDATA[Jaume Bach  Gabriel MoraSpain]]></title>
+            <link>https://arquitecturaviva.com/works/central-telefonica-en-barcelona</link>
+            <guid>https://arquitecturaviva.com/works/central-telefonica-en-barcelona</guid>
+            <description><![CDATA[<p><strong>Jaume Bach  Gabriel MoraSpain</strong></p>]]></description>
+            <enclosure url="https://arquitecturaviva.com/assets/uploads/obras/59925/av_thumb__av_imagen.jpeg?h=7044ec5c" type="image/jpeg" length="1024" />
+            <media:content url="https://arquitecturaviva.com/assets/uploads/obras/59925/av_thumb__av_imagen.jpeg?h=7044ec5c" medium="image" />
+        </item>
+        <item>
+            <title><![CDATA[Vallribera Noray ArquitectesSpain]]></title>
+            <link>https://arquitecturaviva.com/works/casa-129ell-en-sabadell</link>
+            <guid>https://arquitecturaviva.com/works/casa-129ell-en-sabadell</guid>
+            <description><![CDATA[<p><strong>Vallribera Noray ArquitectesSpain</strong></p>]]></description>
+            <enclosure url="https://arquitecturaviva.com/assets/uploads/obras/59913/av_imagen_listados.jpeg?h=0f9bdb6b" type="image/jpeg" length="1024" />
+            <media:content url="https://arquitecturaviva.com/assets/uploads/obras/59913/av_imagen_listados.jpeg?h=0f9bdb6b" medium="image" />
+        </item>
         <item>
             <title><![CDATA[OLAestudioSpain]]></title>
             <link>https://arquitecturaviva.com/works/mercado-de-ponteareas</link>
@@ -149,22 +165,6 @@
             <description><![CDATA[<p><strong>Whale!Chile</strong></p>]]></description>
             <enclosure url="https://arquitecturaviva.com/assets/uploads/obras/59749/av_thumb__av_imagen.webp?h=172ecb52" type="image/jpeg" length="1024" />
             <media:content url="https://arquitecturaviva.com/assets/uploads/obras/59749/av_thumb__av_imagen.webp?h=172ecb52" medium="image" />
-        </item>
-        <item>
-            <title><![CDATA[Natura Futura ArquitecturaEcuador]]></title>
-            <link>https://arquitecturaviva.com/works/centro-desarrollo-y-de-produccion-rural-la-panificadora-en-babahoyo</link>
-            <guid>https://arquitecturaviva.com/works/centro-desarrollo-y-de-produccion-rural-la-panificadora-en-babahoyo</guid>
-            <description><![CDATA[<p><strong>Natura Futura ArquitecturaEcuador</strong></p>]]></description>
-            <enclosure url="https://arquitecturaviva.com/assets/uploads/obras/59801/av_thumb__av_imagen.webp?h=99d7079b" type="image/jpeg" length="1024" />
-            <media:content url="https://arquitecturaviva.com/assets/uploads/obras/59801/av_thumb__av_imagen.webp?h=99d7079b" medium="image" />
-        </item>
-        <item>
-            <title><![CDATA[Mold ArchitectsGreece]]></title>
-            <link>https://arquitecturaviva.com/works/hotel-perma-serifos</link>
-            <guid>https://arquitecturaviva.com/works/hotel-perma-serifos</guid>
-            <description><![CDATA[<p><strong>Mold ArchitectsGreece</strong></p>]]></description>
-            <enclosure url="https://arquitecturaviva.com/assets/uploads/obras/59803/av_thumb__av_imagen.webp?h=fe7092c1" type="image/jpeg" length="1024" />
-            <media:content url="https://arquitecturaviva.com/assets/uploads/obras/59803/av_thumb__av_imagen.webp?h=fe7092c1" medium="image" />
         </item>
 </channel>
 </rss>
