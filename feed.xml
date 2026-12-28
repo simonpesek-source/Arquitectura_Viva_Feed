@@ -4,15 +4,23 @@
   <title>Arquitectura Viva - Works</title>
   <link>https://arquitecturaviva.com/works</link>
   <description>Nejnovější projekty z Arquitectura Viva</description>
-  <lastBuildDate>Sun, 27 Dec 2026 14:54:45 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 18:14:54 GMT</lastBuildDate>
   
+        <item>
+            <title><![CDATA[MOS Architects  Adamo-Faiden Arquitectos  Equipo de ArquitecturaParaguay]]></title>
+            <link>https://arquitecturaviva.com/works/vivienda-social-chacarita-alta-en-asuncion</link>
+            <guid>https://arquitecturaviva.com/works/vivienda-social-chacarita-alta-en-asuncion</guid>
+            <description><![CDATA[<p><strong>MOS Architects  Adamo-Faiden Arquitectos  Equipo de ArquitecturaParaguay</strong></p>]]></description>
+            <enclosure url="https://arquitecturaviva.com/assets/uploads/obras/59953/av_thumb__av_imagen.jpeg?h=f2ae7221" type="image/jpeg" length="1024" />
+            <media:content url="https://arquitecturaviva.com/assets/uploads/obras/59953/av_thumb__av_imagen.jpeg?h=f2ae7221" medium="image" />
+        </item>
         <item>
             <title><![CDATA[WallmakersIndia]]></title>
             <link>https://arquitecturaviva.com/works/casa-pala-en-pravithanam</link>
             <guid>https://arquitecturaviva.com/works/casa-pala-en-pravithanam</guid>
             <description><![CDATA[<p><strong>WallmakersIndia</strong></p>]]></description>
-            <enclosure url="https://arquitecturaviva.com/assets/uploads/obras/59945/av_thumb__av_imagen.webp?h=6090278a" type="image/jpeg" length="1024" />
-            <media:content url="https://arquitecturaviva.com/assets/uploads/obras/59945/av_thumb__av_imagen.webp?h=6090278a" medium="image" />
+            <enclosure url="https://arquitecturaviva.com/assets/uploads/obras/59945/av_thumb__av_imagen.webp?h=f7103b04" type="image/jpeg" length="1024" />
+            <media:content url="https://arquitecturaviva.com/assets/uploads/obras/59945/av_thumb__av_imagen.webp?h=f7103b04" medium="image" />
         </item>
         <item>
             <title><![CDATA[Estudio Botteri-ConnellArgentina]]></title>
@@ -157,14 +165,6 @@
             <description><![CDATA[<p><strong>Santa-Cruz ArquitecturaSpain</strong></p>]]></description>
             <enclosure url="https://arquitecturaviva.com/assets/uploads/obras/59851/av_thumb__av_imagen.webp?h=62f774e9" type="image/jpeg" length="1024" />
             <media:content url="https://arquitecturaviva.com/assets/uploads/obras/59851/av_thumb__av_imagen.webp?h=62f774e9" medium="image" />
-        </item>
-        <item>
-            <title><![CDATA[ZHA - Zaha Hadid ArchitectsMorocco]]></title>
-            <link>https://arquitecturaviva.com/works/teatro-real-de-rabat</link>
-            <guid>https://arquitecturaviva.com/works/teatro-real-de-rabat</guid>
-            <description><![CDATA[<p><strong>ZHA - Zaha Hadid ArchitectsMorocco</strong></p>]]></description>
-            <enclosure url="https://arquitecturaviva.com/assets/uploads/obras/59847/av_thumb__av_imagen.webp?h=d353c7ed" type="image/jpeg" length="1024" />
-            <media:content url="https://arquitecturaviva.com/assets/uploads/obras/59847/av_thumb__av_imagen.webp?h=d353c7ed" medium="image" />
         </item>
 </channel>
 </rss>
