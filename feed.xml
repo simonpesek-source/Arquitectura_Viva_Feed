@@ -4,8 +4,16 @@
   <title>Arquitectura Viva - Works</title>
   <link>https://arquitecturaviva.com/works</link>
   <description>Nejnovější projekty z Arquitectura Viva</description>
-  <lastBuildDate>Fri, 01 Jan 2027 16:10:22 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 14:53:28 GMT</lastBuildDate>
   
+        <item>
+            <title><![CDATA[Studio di Architettura Zermani AssociatiItaly]]></title>
+            <link>https://arquitecturaviva.com/works/palacio-prosperi-sacrati-en-ferrara</link>
+            <guid>https://arquitecturaviva.com/works/palacio-prosperi-sacrati-en-ferrara</guid>
+            <description><![CDATA[<p><strong>Studio di Architettura Zermani AssociatiItaly</strong></p>]]></description>
+            <enclosure url="https://arquitecturaviva.com/assets/uploads/obras/59955/av_thumb__av_imagen.webp?h=c339e3da" type="image/jpeg" length="1024" />
+            <media:content url="https://arquitecturaviva.com/assets/uploads/obras/59955/av_thumb__av_imagen.webp?h=c339e3da" medium="image" />
+        </item>
         <item>
             <title><![CDATA[trasbordo arquitecturaSpain]]></title>
             <link>https://arquitecturaviva.com/works/escuela-convento-de-luis-cubillo-de-arteaga</link>
@@ -157,14 +165,6 @@
             <description><![CDATA[<p><strong>Rafael Moneo  IsolarchitettiItaly</strong></p>]]></description>
             <enclosure url="https://arquitecturaviva.com/assets/uploads/obras/59871/av_imagen_listados.webp?h=4be8627f" type="image/jpeg" length="1024" />
             <media:content url="https://arquitecturaviva.com/assets/uploads/obras/59871/av_imagen_listados.webp?h=4be8627f" medium="image" />
-        </item>
-        <item>
-            <title><![CDATA[JKMMFinland]]></title>
-            <link>https://arquitecturaviva.com/works/museo-nacional-de-finlandia-en-helsinki</link>
-            <guid>https://arquitecturaviva.com/works/museo-nacional-de-finlandia-en-helsinki</guid>
-            <description><![CDATA[<p><strong>JKMMFinland</strong></p>]]></description>
-            <enclosure url="https://arquitecturaviva.com/assets/uploads/obras/59867/av_thumb__av_imagen.webp?h=349382ff" type="image/jpeg" length="1024" />
-            <media:content url="https://arquitecturaviva.com/assets/uploads/obras/59867/av_thumb__av_imagen.webp?h=349382ff" medium="image" />
         </item>
 </channel>
 </rss>
